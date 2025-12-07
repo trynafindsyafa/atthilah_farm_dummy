@@ -1,0 +1,77 @@
+/* Container Utama */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Kotak Login (Card) */
+.login-box {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 380px;
+    text-align: center;
+}
+
+/* Judul */
+.login-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* Grup Input */
+.input-group {
+    margin-bottom: 20px;
+}
+
+/* Input Field */
+.login-input {
+    width: 100%;
+    padding: 15px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* Tombol Masuk */
+.login-button {
+    width: 100%;
+    padding: 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+/* Teks Error */
+.error-text {
+    color: red;
+    margin-bottom: 10px;
+    text-align: left;
+    font-size: 14px;
+}
+
+/* Link Lupa Password */
+.forgot-password {
+    margin-top: 20px;
+    font-size: 14px;
+    text-align: left;
+}
+
+.forgot-password-link {
+    color: #007bff;
+    text-decoration: none;
+}
